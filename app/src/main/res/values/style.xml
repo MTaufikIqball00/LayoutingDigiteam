@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="GridCell">
+        <item name="android:layout_width">20dp</item>
+        <item name="android:layout_height">20dp</item>
+        <item name="android:layout_margin">2dp</item>
+    </style>
+
+</resources>
+
+
+    <!--
+        Tanggal Pengerjaan : 16 April 2025
+        Nama    : M Taufik Iqbal
+        NIM     : 10122336
+        Kelas   : P.ANDRO 4
+    -->
